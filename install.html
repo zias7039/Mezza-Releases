@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>설치와 인증키 · Mezza 사용 설명서</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">본문으로 건너뛰기</a>
+<header><div class="bar">
+<a class="brand" href="index.html"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 40 40"><path d="M4 10l16-8 16 8v20l-16 8-16-8z" fill="#2bb3a3"/><path d="M12 14v14M20 18v16M28 14v14" stroke="#15302f" stroke-width="3"/></svg>Mezza<small>사용 설명서</small></a>
+<div class="search" role="search">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#a9c6c1" stroke-width="1.6"><circle cx="7" cy="7" r="5"/><path d="M11 11l3.5 3.5"/></svg>
+<input id="q" type="search" placeholder="설명서 검색 (예: 메일, 엑셀)" aria-label="설명서 검색" autocomplete="off" aria-controls="results">
+<div id="results" hidden></div>
+<p id="search-status" class="sr" role="status"></p>
+</div>
+<a class="get" href="https://github.com/zias7039/Mezza-Releases/releases/latest/download/Mezza_Setup.exe"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#0e2423" stroke-width="1.8"><path d="M8 2v8M4.5 7L8 10.5 11.5 7M2.5 13.5h11"/></svg>설치 파일 받기</a>
+</div></header>
+<div class="wrap">
+<nav class="toc" aria-label="설명서 목차"><h2>시작하기</h2><ul><li><a href="install.html" aria-current="page">설치와 인증키</a></li><li><a href="first-run.html">처음 실행하기</a></li></ul><h2>일정 담기</h2><ul><li><a href="dart.html">DART에서 일정 담기</a></li><li><a href="excel.html">엑셀 일괄 등록</a></li><li><a href="manager-bulk.html">내 운용사 일정 일괄 등록</a></li></ul><h2>처리와 알림</h2><ul><li><a href="handle.html">입금 확인 · 청구 접수</a></li><li><a href="mail.html">메일 자동 발송</a></li><li><a href="alerts.html">신규 · 정정 공시 알림</a></li></ul><h2>참고</h2><ul><li><a href="funds.html">운용사 · 펀드별 배정 검색</a></li><li><a href="manager-dashboard.html">운용사별 대시보드</a></li><li><a href="cb.html">CB 시세 · 조건</a></li><li><a href="backup.html">저장 · 백업 · 업데이트</a></li></ul></nav>
+<main id="content">
+<p class="crumb">시작하기 › 설치와 인증키</p>
+<h1>설치와 인증키</h1>
+<p class="lead"><code>Mezza_Setup.exe</code> 하나로 설치합니다. Python은 설치하지 않아도 됩니다.</p>
+
+<ol class="steps">
+<li><h2>설치 파일 받기</h2><p><a href="https://github.com/zias7039/Mezza-Releases/releases/latest/download/Mezza_Setup.exe">설치 파일(Mezza_Setup.exe)</a>을 받아 실행하고 설치에 동의합니다. 프로그램은 <code>%LOCALAPPDATA%\Programs\Mezza</code>에 설치됩니다.</p></li>
+<li><h2>인증키 넣기</h2><p>설치 마지막 창에 <a href="https://opendart.fss.or.kr/">OpenDART</a> 인증키와 한국투자증권 시세용 키를 넣습니다. OpenDART 키는 공시 조회와 원장 등록에 필요하고, 한투 키는 CB 시세를 볼 때만 씁니다. 빈칸은 건너뛰어도 됩니다.</p><p>키는 이 Windows 계정에 암호화해 보관합니다.</p></li>
+<li><h2>Mezza 설정 알아 두기</h2><p>시작 메뉴에서 <b>Mezza 설정</b>을 검색하면 아래 버튼이 있는 창이 열립니다.</p>
+<table><thead><tr><th scope="col">버튼</th><th scope="col">하는 일</th></tr></thead><tbody>
+<tr><td>업데이트 확인</td><td>새 버전이 있으면 변경 내용을 보여 주고 설치합니다.</td></tr>
+<tr><td>DART · 한투 인증키 설정</td><td>설치 때 넣은 인증키를 바꿉니다.</td></tr>
+<tr><td>DART 알림 예약</td><td>신규·정정 공시 확인을 Windows 작업으로 등록합니다.</td></tr>
+<tr><td>메일 발송 예약</td><td>매일 아침 메일 발송을 Windows 작업으로 등록합니다.</td></tr>
+<tr><td>백업 폴더 열기</td><td>업데이트 전에 자동으로 만든 백업 폴더를 엽니다.</td></tr>
+<tr><td>이전 버전으로 복구</td><td>원장은 그대로 두고 프로그램만 이전 버전으로 되돌립니다.</td></tr>
+<tr><td>Mezza 종료</td><td>브라우저 탭을 닫아도 남아 있는 Mezza 서버를 끕니다.</td></tr>
+</tbody></table></li>
+</ol>
+<aside class="warn"><p>설치 파일에 코드 서명이 없어 Windows가 경고 창을 띄울 수 있습니다.</p></aside>
+<aside class="note"><p>인증키를 바꾼 뒤에는 <b>Mezza 설정 → Mezza 종료</b>를 누르고 Mezza를 다시 실행해야 새 키가 적용됩니다.</p></aside>
+
+<nav class="pager" aria-label="이전·다음 쪽"><a href="index.html"><small>이전</small><b>‹ 처음</b></a><a class="next" href="first-run.html"><small>다음</small><b>처음 실행하기 ›</b></a></nav>
+<footer><p>공시 자료의 출처는 <a href="https://opendart.fss.or.kr/">금융감독원 OpenDART</a>입니다. Mezza가 추출·가공한 자료이며 금융감독원의 심사·승인을 받은 서비스가 아닙니다. 원문은 접수번호로 <a href="https://dart.fss.or.kr/">DART</a>에서 확인하세요.</p><p><a href="https://github.com/zias7039/Mezza-Releases">GitHub 저장소</a> · <a href="https://github.com/zias7039/Mezza-Releases/releases">버전별 변경 사항</a></p></footer>
+</main>
+</div>
+<script src="search.js"></script>
+</body>
+</html>

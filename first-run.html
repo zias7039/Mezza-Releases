@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>처음 실행하기 · Mezza 사용 설명서</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">본문으로 건너뛰기</a>
+<header><div class="bar">
+<a class="brand" href="index.html"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 40 40"><path d="M4 10l16-8 16 8v20l-16 8-16-8z" fill="#2bb3a3"/><path d="M12 14v14M20 18v16M28 14v14" stroke="#15302f" stroke-width="3"/></svg>Mezza<small>사용 설명서</small></a>
+<div class="search" role="search">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#a9c6c1" stroke-width="1.6"><circle cx="7" cy="7" r="5"/><path d="M11 11l3.5 3.5"/></svg>
+<input id="q" type="search" placeholder="설명서 검색 (예: 메일, 엑셀)" aria-label="설명서 검색" autocomplete="off" aria-controls="results">
+<div id="results" hidden></div>
+<p id="search-status" class="sr" role="status"></p>
+</div>
+<a class="get" href="https://github.com/zias7039/Mezza-Releases/releases/latest/download/Mezza_Setup.exe"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#0e2423" stroke-width="1.8"><path d="M8 2v8M4.5 7L8 10.5 11.5 7M2.5 13.5h11"/></svg>설치 파일 받기</a>
+</div></header>
+<div class="wrap">
+<nav class="toc" aria-label="설명서 목차"><h2>시작하기</h2><ul><li><a href="install.html">설치와 인증키</a></li><li><a href="first-run.html" aria-current="page">처음 실행하기</a></li></ul><h2>일정 담기</h2><ul><li><a href="dart.html">DART에서 일정 담기</a></li><li><a href="excel.html">엑셀 일괄 등록</a></li><li><a href="manager-bulk.html">내 운용사 일정 일괄 등록</a></li></ul><h2>처리와 알림</h2><ul><li><a href="handle.html">입금 확인 · 청구 접수</a></li><li><a href="mail.html">메일 자동 발송</a></li><li><a href="alerts.html">신규 · 정정 공시 알림</a></li></ul><h2>참고</h2><ul><li><a href="funds.html">운용사 · 펀드별 배정 검색</a></li><li><a href="manager-dashboard.html">운용사별 대시보드</a></li><li><a href="cb.html">CB 시세 · 조건</a></li><li><a href="backup.html">저장 · 백업 · 업데이트</a></li></ul></nav>
+<main id="content">
+<p class="crumb">시작하기 › 처음 실행하기</p>
+<h1>처음 실행하기</h1>
+<p class="lead">바탕 화면이나 시작 메뉴의 <b>Mezza</b>를 실행하면 브라우저에 <code>http://127.0.0.1:8764/</code>가 열립니다. 이 주소는 Mezza를 실행한 PC에서만 열립니다.</p>
+
+<ol class="steps">
+<li><h2>DART 공시에서 일정 담기</h2><p>내 원장이 비어 있으면 <b>DART 발행 공시</b>가 먼저 열립니다. <b>일정 보기</b>에서 필요한 일정을 골라 내 원장에 등록합니다. <b>대시보드</b>에서는 엑셀 가져오기와 직접 등록도 할 수 있습니다. 자세한 방법은 <a href="dart.html">DART에서 일정 담기</a>에 있습니다.</p></li>
+<li><h2>메일 브리핑 확인하기</h2><p><b>메일 브리핑</b>에서 받는 사람이 읽을 내용을 미리 봅니다. <b>본문 복사</b>로 텍스트를 복사하거나 <b>메일 저장</b>으로 HTML 파일을 내려받습니다.</p></li>
+<li><h2>예시로 둘러보기</h2><p>원장 전환 버튼에서 가상 종목 예시를 고를 수 있습니다. 예시를 고쳐도 내 원장과 자동 메일에는 반영되지 않습니다.</p></li>
+</ol>
+<h2>화면 메뉴</h2>
+<table><thead><tr><th scope="col">메뉴</th><th scope="col">보는 것</th></tr></thead><tbody>
+<tr><td>대시보드</td><td>기한 경과·당일·7일 안 일정 요약과 메일 브리핑 카드</td></tr>
+<tr><td>일정 관리</td><td>내 원장의 모든 일정. 행을 열어 수정하거나 결과를 기록합니다.</td></tr>
+<tr><td>캘린더</td><td>원장 일정을 유형별 색으로 표시한 월 달력</td></tr>
+<tr><td>DART 공시</td><td>CB·BW·EB 발행 결정 공시와 운용사·펀드별 배정</td></tr>
+<tr><td>메일 브리핑</td><td>받는 사람이 읽을 메일 미리보기</td></tr>
+<tr><td>발송 이력</td><td>받는 사람별 최근 발송 결과</td></tr>
+</tbody></table>
+<figure><img src="screens/calendar.png" alt="2026년 12월 캘린더. 가상 예시 일정이 유형별 색 점과 함께 날짜 칸에 표시되어 있다." loading="lazy"><figcaption>캘린더 · 풋옵션, 상환, 리픽싱, 이자, 콜옵션을 색으로 나눠 봅니다. 화면의 종목은 가상 예시입니다.</figcaption></figure>
+<aside class="note"><p>스마트폰에서는 Mezza 화면을 열 수 없습니다. 받은 메일로 일정을 확인합니다.</p></aside>
+
+<nav class="pager" aria-label="이전·다음 쪽"><a href="install.html"><small>이전</small><b>‹ 설치와 인증키</b></a><a class="next" href="dart.html"><small>다음</small><b>DART에서 일정 담기 ›</b></a></nav>
+<footer><p>공시 자료의 출처는 <a href="https://opendart.fss.or.kr/">금융감독원 OpenDART</a>입니다. Mezza가 추출·가공한 자료이며 금융감독원의 심사·승인을 받은 서비스가 아닙니다. 원문은 접수번호로 <a href="https://dart.fss.or.kr/">DART</a>에서 확인하세요.</p><p><a href="https://github.com/zias7039/Mezza-Releases">GitHub 저장소</a> · <a href="https://github.com/zias7039/Mezza-Releases/releases">버전별 변경 사항</a></p></footer>
+</main>
+</div>
+<script src="search.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CB 시세 · 조건 · Mezza 사용 설명서</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">본문으로 건너뛰기</a>
+<header><div class="bar">
+<a class="brand" href="index.html"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 40 40"><path d="M4 10l16-8 16 8v20l-16 8-16-8z" fill="#2bb3a3"/><path d="M12 14v14M20 18v16M28 14v14" stroke="#15302f" stroke-width="3"/></svg>Mezza<small>사용 설명서</small></a>
+<div class="search" role="search">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#a9c6c1" stroke-width="1.6"><circle cx="7" cy="7" r="5"/><path d="M11 11l3.5 3.5"/></svg>
+<input id="q" type="search" placeholder="설명서 검색 (예: 메일, 엑셀)" aria-label="설명서 검색" autocomplete="off" aria-controls="results">
+<div id="results" hidden></div>
+<p id="search-status" class="sr" role="status"></p>
+</div>
+<a class="get" href="https://github.com/zias7039/Mezza-Releases/releases/latest/download/Mezza_Setup.exe"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#0e2423" stroke-width="1.8"><path d="M8 2v8M4.5 7L8 10.5 11.5 7M2.5 13.5h11"/></svg>설치 파일 받기</a>
+</div></header>
+<div class="wrap">
+<nav class="toc" aria-label="설명서 목차"><h2>시작하기</h2><ul><li><a href="install.html">설치와 인증키</a></li><li><a href="first-run.html">처음 실행하기</a></li></ul><h2>일정 담기</h2><ul><li><a href="dart.html">DART에서 일정 담기</a></li><li><a href="excel.html">엑셀 일괄 등록</a></li><li><a href="manager-bulk.html">내 운용사 일정 일괄 등록</a></li></ul><h2>처리와 알림</h2><ul><li><a href="handle.html">입금 확인 · 청구 접수</a></li><li><a href="mail.html">메일 자동 발송</a></li><li><a href="alerts.html">신규 · 정정 공시 알림</a></li></ul><h2>참고</h2><ul><li><a href="funds.html">운용사 · 펀드별 배정 검색</a></li><li><a href="manager-dashboard.html">운용사별 대시보드</a></li><li><a href="cb.html" aria-current="page">CB 시세 · 조건</a></li><li><a href="backup.html">저장 · 백업 · 업데이트</a></li></ul></nav>
+<main id="content">
+<p class="crumb">참고 › CB 시세 · 조건</p>
+<h1>CB 시세 · 조건</h1>
+<p class="lead">CB 종목의 현재가, 참고 패리티, 회차 잔액과 YTM·YTP·YTC를 봅니다. 한국투자증권 키가 필요합니다.</p>
+
+<ol class="steps">
+<li><h2>한투 키 넣기</h2><p>시작 메뉴 <b>Mezza 설정 → DART · 한투 인증키 설정</b>에서 한국투자증권 실전투자 App Key와 App Secret을 넣습니다. Mezza는 시세만 조회하고 주문이나 계좌 조회는 하지 않습니다.</p></li>
+<li><h2>시세·조건 열기</h2><p>DART 공시에서 CB 종목명을 누르거나, 운용사 · 펀드별 배정 또는 원장 상세에서 <b>시세·조건</b>을 고릅니다. 대시보드의 <b>CB 시세·조건</b>은 원장의 미처리 CB를 가까운 일정 순으로 묶어 보여 줍니다.</p></li>
+</ol>
+<table><thead><tr><th scope="col">항목</th><th scope="col">뜻</th></tr></thead><tbody>
+<tr><td>참고 패리티</td><td>전환비율 100%인 CB에서 현재가 ÷ 화면의 전환가액 × 100</td></tr>
+<tr><td>잔액</td><td>발행 회차 전체의 공시상 미상환 권면금액. 펀드별 보유잔고와 다릅니다.</td></tr>
+<tr><td>YTM · YTP · YTC</td><td>만기, 조기상환, 매도청구에 대해 공시에 적힌 약정 이율. 매입단가 기준 수익률이 아닙니다.</td></tr>
+<tr><td>리픽싱</td><td>공시 기재일이나 납입일을 기준으로 계산한 값</td></tr>
+</tbody></table>
+<aside class="note"><p>잔액은 최근 550일 안의 관련 공시 최대 15건에서 읽습니다. 최신 상환이나 조정이 빠질 수 있으니 기준일과 원문을 확인하세요. <b>*</b> 표시는 후속 공시 확인이 필요한 항목입니다.</p></aside>
+
+<nav class="pager" aria-label="이전·다음 쪽"><a href="manager-dashboard.html"><small>이전</small><b>‹ 운용사별 대시보드</b></a><a class="next" href="backup.html"><small>다음</small><b>저장 · 백업 · 업데이트 ›</b></a></nav>
+<footer><p>공시 자료의 출처는 <a href="https://opendart.fss.or.kr/">금융감독원 OpenDART</a>입니다. Mezza가 추출·가공한 자료이며 금융감독원의 심사·승인을 받은 서비스가 아닙니다. 원문은 접수번호로 <a href="https://dart.fss.or.kr/">DART</a>에서 확인하세요.</p><p><a href="https://github.com/zias7039/Mezza-Releases">GitHub 저장소</a> · <a href="https://github.com/zias7039/Mezza-Releases/releases">버전별 변경 사항</a></p></footer>
+</main>
+</div>
+<script src="search.js"></script>
+</body>
+</html>

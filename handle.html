@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>입금 확인 · 청구 접수 · Mezza 사용 설명서</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">본문으로 건너뛰기</a>
+<header><div class="bar">
+<a class="brand" href="index.html"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 40 40"><path d="M4 10l16-8 16 8v20l-16 8-16-8z" fill="#2bb3a3"/><path d="M12 14v14M20 18v16M28 14v14" stroke="#15302f" stroke-width="3"/></svg>Mezza<small>사용 설명서</small></a>
+<div class="search" role="search">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#a9c6c1" stroke-width="1.6"><circle cx="7" cy="7" r="5"/><path d="M11 11l3.5 3.5"/></svg>
+<input id="q" type="search" placeholder="설명서 검색 (예: 메일, 엑셀)" aria-label="설명서 검색" autocomplete="off" aria-controls="results">
+<div id="results" hidden></div>
+<p id="search-status" class="sr" role="status"></p>
+</div>
+<a class="get" href="https://github.com/zias7039/Mezza-Releases/releases/latest/download/Mezza_Setup.exe"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#0e2423" stroke-width="1.8"><path d="M8 2v8M4.5 7L8 10.5 11.5 7M2.5 13.5h11"/></svg>설치 파일 받기</a>
+</div></header>
+<div class="wrap">
+<nav class="toc" aria-label="설명서 목차"><h2>시작하기</h2><ul><li><a href="install.html">설치와 인증키</a></li><li><a href="first-run.html">처음 실행하기</a></li></ul><h2>일정 담기</h2><ul><li><a href="dart.html">DART에서 일정 담기</a></li><li><a href="excel.html">엑셀 일괄 등록</a></li><li><a href="manager-bulk.html">내 운용사 일정 일괄 등록</a></li></ul><h2>처리와 알림</h2><ul><li><a href="handle.html" aria-current="page">입금 확인 · 청구 접수</a></li><li><a href="mail.html">메일 자동 발송</a></li><li><a href="alerts.html">신규 · 정정 공시 알림</a></li></ul><h2>참고</h2><ul><li><a href="funds.html">운용사 · 펀드별 배정 검색</a></li><li><a href="manager-dashboard.html">운용사별 대시보드</a></li><li><a href="cb.html">CB 시세 · 조건</a></li><li><a href="backup.html">저장 · 백업 · 업데이트</a></li></ul></nav>
+<main id="content">
+<p class="crumb">처리와 알림 › 입금 확인 · 청구 접수</p>
+<h1>입금 확인 · 청구 접수</h1>
+<p class="lead"><b>일정 관리</b>에서 행을 열어 일정을 고치거나 처리 결과를 기록합니다. 기록은 변경 이력에 남습니다.</p>
+
+<figure><img src="screens/ledger.png" alt="Mezza 일정 관리 화면. 가상 예시 종목의 조기 상환, 풋옵션 청구, 리픽싱, 만기 상환 일정이 남은 기간, 금액, 담당자와 함께 날짜순으로 나열되어 있다." loading="lazy"><figcaption>일정 관리 · 기한이 지난 일정이 맨 위에 옵니다. 화면의 종목·펀드·담당자는 가상 예시입니다.</figcaption></figure>
+<table><thead><tr><th scope="col">일정</th><th scope="col">완료하는 방법</th></tr></thead><tbody>
+<tr><td>만기 · 조기 상환 · 이자</td><td><b>입금 확인</b>에 실제 입금일과 근거를 기록합니다. 일부만 들어오면 잔액을 나눠 관리합니다.</td></tr>
+<tr><td>풋옵션</td><td>청구했다면 <b>청구 접수</b>에 접수일과 근거를 적습니다. 지급 대기로 바뀌면 약정 상환일에 입금을 확인합니다.</td></tr>
+<tr><td>리픽싱 · 콜옵션 · 전환 청구</td><td>처리 근거를 기록합니다.</td></tr>
+<tr><td>미행사 · 잘못 등록한 건</td><td>이유를 적고 <b>제외</b>합니다.</td></tr>
+</tbody></table>
+<p><b>처리 취소</b>는 바로 앞 단계로 되돌립니다. 약정일은 계약서를 기준으로 직접 넣습니다. Mezza는 휴일 조정이나 반복 일정을 만들지 않습니다. 처리 예정일을 약정일보다 일찍 넣으면 그날을 먼저 알려 줍니다.</p>
+<aside class="note"><p>풋옵션은 청구가 결정되기 전까지 상환 예정액에 넣지 않습니다. 금액을 넣지 않은 일정은 합계에서 빠지고 건수로 표시됩니다.</p></aside>
+
+<nav class="pager" aria-label="이전·다음 쪽"><a href="manager-bulk.html"><small>이전</small><b>‹ 내 운용사 일정 일괄 등록</b></a><a class="next" href="mail.html"><small>다음</small><b>메일 자동 발송 ›</b></a></nav>
+<footer><p>공시 자료의 출처는 <a href="https://opendart.fss.or.kr/">금융감독원 OpenDART</a>입니다. Mezza가 추출·가공한 자료이며 금융감독원의 심사·승인을 받은 서비스가 아닙니다. 원문은 접수번호로 <a href="https://dart.fss.or.kr/">DART</a>에서 확인하세요.</p><p><a href="https://github.com/zias7039/Mezza-Releases">GitHub 저장소</a> · <a href="https://github.com/zias7039/Mezza-Releases/releases">버전별 변경 사항</a></p></footer>
+</main>
+</div>
+<script src="search.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DART에서 일정 담기 · Mezza 사용 설명서</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">본문으로 건너뛰기</a>
+<header><div class="bar">
+<a class="brand" href="index.html"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 40 40"><path d="M4 10l16-8 16 8v20l-16 8-16-8z" fill="#2bb3a3"/><path d="M12 14v14M20 18v16M28 14v14" stroke="#15302f" stroke-width="3"/></svg>Mezza<small>사용 설명서</small></a>
+<div class="search" role="search">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#a9c6c1" stroke-width="1.6"><circle cx="7" cy="7" r="5"/><path d="M11 11l3.5 3.5"/></svg>
+<input id="q" type="search" placeholder="설명서 검색 (예: 메일, 엑셀)" aria-label="설명서 검색" autocomplete="off" aria-controls="results">
+<div id="results" hidden></div>
+<p id="search-status" class="sr" role="status"></p>
+</div>
+<a class="get" href="https://github.com/zias7039/Mezza-Releases/releases/latest/download/Mezza_Setup.exe"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#0e2423" stroke-width="1.8"><path d="M8 2v8M4.5 7L8 10.5 11.5 7M2.5 13.5h11"/></svg>설치 파일 받기</a>
+</div></header>
+<div class="wrap">
+<nav class="toc" aria-label="설명서 목차"><h2>시작하기</h2><ul><li><a href="install.html">설치와 인증키</a></li><li><a href="first-run.html">처음 실행하기</a></li></ul><h2>일정 담기</h2><ul><li><a href="dart.html" aria-current="page">DART에서 일정 담기</a></li><li><a href="excel.html">엑셀 일괄 등록</a></li><li><a href="manager-bulk.html">내 운용사 일정 일괄 등록</a></li></ul><h2>처리와 알림</h2><ul><li><a href="handle.html">입금 확인 · 청구 접수</a></li><li><a href="mail.html">메일 자동 발송</a></li><li><a href="alerts.html">신규 · 정정 공시 알림</a></li></ul><h2>참고</h2><ul><li><a href="funds.html">운용사 · 펀드별 배정 검색</a></li><li><a href="manager-dashboard.html">운용사별 대시보드</a></li><li><a href="cb.html">CB 시세 · 조건</a></li><li><a href="backup.html">저장 · 백업 · 업데이트</a></li></ul></nav>
+<main id="content">
+<p class="crumb">일정 담기 › DART에서 일정 담기</p>
+<h1>DART에서 일정 담기</h1>
+<p class="lead">CB·BW·EB 발행 결정 공시에서 필요한 날짜만 골라 내 원장에 넣습니다. 원장에 넣은 일정만 메일 브리핑에 나옵니다.</p>
+
+<figure><img src="screens/dart-list.png" alt="DART 발행 공시 목록. 최근 30일 CB 발행결정마다 발행 총액, 납입일, 만기일과 풋·콜 일정 개수가 표시되어 있다." loading="lazy"><figcaption>DART 발행 공시 · 유형 탭, 검색, 기간을 바꿔 목록을 좁힙니다.</figcaption></figure>
+<ol class="steps">
+<li><h2>공시 목록 좁히기</h2><p><b>DART 공시</b>는 전체 시장의 CB·BW·EB 발행 결정 주요사항보고서를 접수일 기준으로 보여 줍니다. 기본 기간은 최근 30일이고 7일, 90일, 1년, 5년으로 바꾸거나 종료일을 과거로 옮길 수 있습니다. 유형 탭을 누르거나 회사명, 종목코드, 접수번호로 검색해 목록을 좁힙니다.</p></li>
+<li><h2>한 회사만 보기</h2><p><b>기업별 조회</b>에서 회사명 일부나 종목코드로 기업을 고르면 그 발행사의 1년, 3년, 5년 공시를 봅니다. 이름이 같은 기업은 종목코드와 고유번호로 구별합니다.</p></li>
+<li><h2>다가오는 일정 모아 보기</h2><p><b>향후 30일 일정 보기</b>는 현재 검색 결과에서 오늘부터 30일 안의 날짜만 모읍니다. 청구 시작일과 마감일은 따로 셉니다. 원문을 처음 읽을 때는 시간이 걸릴 수 있습니다.</p></li>
+<li><h2>조건·일정 검토하기</h2><p>종목 줄의 <b>조건·일정</b>을 누르면 납입일, 만기일, 전환·교환·신주인수권 행사 기간, 원문 표의 풋·콜 일정이 유형별로 묶여 열립니다. 리픽싱 계산값은 발행일을 납입일로 가정한 값이므로 원문의 날짜와 영업일 특약을 대조합니다.</p>
+<figure><img src="screens/dart-detail.png" alt="공시 상세의 내 원장에 등록할 일정 창. 풋옵션 청구 16건, 계산값 표시가 붙은 리픽싱 8건, 콜 통지 분류 안내가 보인다." loading="lazy"><figcaption>내 원장에 등록할 일정 · 노란 글씨는 계산값과 분류 기준입니다.</figcaption></figure></li>
+<li><h2>필요한 일정만 등록하기</h2><p>필요한 일정만 체크하고 <b>N건 등록</b>을 누릅니다. 기한이 지났거나 같은 펀드에 이미 등록한 일정은 빠집니다. Mezza는 등록 직전에 OpenDART에서 최종 공시인지 다시 확인합니다. 펀드명, 담당자, 처리 예정일, 실제 보유분의 금액은 등록 뒤 따로 입력합니다.</p></li>
+</ol>
+<aside class="warn"><p><b>정정 공시가 나와도 등록한 날짜는 바뀌지 않습니다.</b> <b>공시 새로고침</b>으로 확인하고 원문과 대조하세요. 정정으로 대체할 때는 종전 일정을 사유와 함께 제외한 뒤 다시 등록합니다. 이미 청구나 입금이 확인된 건은 실제 기록을 남겨 둡니다.</p></aside>
+<aside class="note"><p>일정 수는 원문에서 읽어 낸 개수입니다. 표 구조나 공시 형식에 따라 빠질 수 있으니 원문 링크에서 확인하세요. 거래소 공시 전체나 현재 미상환 사채 전수 목록과는 범위가 다릅니다.</p></aside>
+<p>공시 목록은 30분, 회사 목록과 5년 전체 목록은 하루 동안 다시 씁니다. <b>공시 새로고침</b>을 누르면 바로 다시 조회합니다.</p>
+
+<nav class="pager" aria-label="이전·다음 쪽"><a href="first-run.html"><small>이전</small><b>‹ 처음 실행하기</b></a><a class="next" href="excel.html"><small>다음</small><b>엑셀 일괄 등록 ›</b></a></nav>
+<footer><p>공시 자료의 출처는 <a href="https://opendart.fss.or.kr/">금융감독원 OpenDART</a>입니다. Mezza가 추출·가공한 자료이며 금융감독원의 심사·승인을 받은 서비스가 아닙니다. 원문은 접수번호로 <a href="https://dart.fss.or.kr/">DART</a>에서 확인하세요.</p><p><a href="https://github.com/zias7039/Mezza-Releases">GitHub 저장소</a> · <a href="https://github.com/zias7039/Mezza-Releases/releases">버전별 변경 사항</a></p></footer>
+</main>
+</div>
+<script src="search.js"></script>
+</body>
+</html>

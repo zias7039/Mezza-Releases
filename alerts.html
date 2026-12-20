@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>신규 · 정정 공시 알림 · Mezza 사용 설명서</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">본문으로 건너뛰기</a>
+<header><div class="bar">
+<a class="brand" href="index.html"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 40 40"><path d="M4 10l16-8 16 8v20l-16 8-16-8z" fill="#2bb3a3"/><path d="M12 14v14M20 18v16M28 14v14" stroke="#15302f" stroke-width="3"/></svg>Mezza<small>사용 설명서</small></a>
+<div class="search" role="search">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#a9c6c1" stroke-width="1.6"><circle cx="7" cy="7" r="5"/><path d="M11 11l3.5 3.5"/></svg>
+<input id="q" type="search" placeholder="설명서 검색 (예: 메일, 엑셀)" aria-label="설명서 검색" autocomplete="off" aria-controls="results">
+<div id="results" hidden></div>
+<p id="search-status" class="sr" role="status"></p>
+</div>
+<a class="get" href="https://github.com/zias7039/Mezza-Releases/releases/latest/download/Mezza_Setup.exe"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#0e2423" stroke-width="1.8"><path d="M8 2v8M4.5 7L8 10.5 11.5 7M2.5 13.5h11"/></svg>설치 파일 받기</a>
+</div></header>
+<div class="wrap">
+<nav class="toc" aria-label="설명서 목차"><h2>시작하기</h2><ul><li><a href="install.html">설치와 인증키</a></li><li><a href="first-run.html">처음 실행하기</a></li></ul><h2>일정 담기</h2><ul><li><a href="dart.html">DART에서 일정 담기</a></li><li><a href="excel.html">엑셀 일괄 등록</a></li><li><a href="manager-bulk.html">내 운용사 일정 일괄 등록</a></li></ul><h2>처리와 알림</h2><ul><li><a href="handle.html">입금 확인 · 청구 접수</a></li><li><a href="mail.html">메일 자동 발송</a></li><li><a href="alerts.html" aria-current="page">신규 · 정정 공시 알림</a></li></ul><h2>참고</h2><ul><li><a href="funds.html">운용사 · 펀드별 배정 검색</a></li><li><a href="manager-dashboard.html">운용사별 대시보드</a></li><li><a href="cb.html">CB 시세 · 조건</a></li><li><a href="backup.html">저장 · 백업 · 업데이트</a></li></ul></nav>
+<main id="content">
+<p class="crumb">처리와 알림 › 신규 · 정정 공시 알림</p>
+<h1>신규 · 정정 공시 알림</h1>
+<p class="lead">내 운용사와 관련된 새 공시와 정정 공시를 매일 두 번 확인해 Windows 알림으로 알려 줍니다.</p>
+
+<ol class="steps">
+<li><h2>알림 켜기</h2><p><b>설정 → 내 운용사</b>에서 <b>신규·정정 공시 알림 받기</b>를 고르고 저장합니다. 기본 운용사만 저장해서는 알림이 켜지지 않습니다.</p></li>
+<li><h2>예약 등록하기</h2><p>시작 메뉴 <b>Mezza 설정 → DART 알림 예약</b>을 한 번 누릅니다. 한국 시각 매일 08:30과 18:00에 실행되며, 브라우저와 Mezza 화면이 닫혀 있어도 돕니다.</p></li>
+<li><h2>알림 확인하기</h2><p>DART 공시 화면의 <b>공시 알림</b>에서 안 읽은 공시를 먼저 보고, <b>지금 확인</b>으로 바로 확인할 수도 있습니다. 최근 내역은 200건까지 보여 줍니다.</p></li>
+</ol>
+<aside class="note"><p>알림은 원장을 추가·수정하거나 메일을 보내지 않습니다. 공시 원문과 실제 보유를 대조한 뒤 직접 등록하세요.</p></aside>
+<aside class="warn"><p>공시가 첨부에만 있거나, 원문에 운용사·회차가 없거나, 표를 인식하지 못하면 알림에서 빠질 수 있습니다. PC 알림이 꺼져 있거나 방해 금지 모드이면 배너가 보이지 않습니다.</p></aside>
+<p><b>알림 끄기</b>로 멈춥니다. 공시 갱신까지 멈추려면 작업 스케줄러에서 <code>MezzaDartWatch</code>를 사용 안 함으로 바꿉니다.</p>
+
+<nav class="pager" aria-label="이전·다음 쪽"><a href="mail.html"><small>이전</small><b>‹ 메일 자동 발송</b></a><a class="next" href="funds.html"><small>다음</small><b>운용사 · 펀드별 배정 검색 ›</b></a></nav>
+<footer><p>공시 자료의 출처는 <a href="https://opendart.fss.or.kr/">금융감독원 OpenDART</a>입니다. Mezza가 추출·가공한 자료이며 금융감독원의 심사·승인을 받은 서비스가 아닙니다. 원문은 접수번호로 <a href="https://dart.fss.or.kr/">DART</a>에서 확인하세요.</p><p><a href="https://github.com/zias7039/Mezza-Releases">GitHub 저장소</a> · <a href="https://github.com/zias7039/Mezza-Releases/releases">버전별 변경 사항</a></p></footer>
+</main>
+</div>
+<script src="search.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mezza 사용 설명서</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">본문으로 건너뛰기</a>
+<header><div class="bar">
+<a class="brand" href="index.html"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 40 40"><path d="M4 10l16-8 16 8v20l-16 8-16-8z" fill="#2bb3a3"/><path d="M12 14v14M20 18v16M28 14v14" stroke="#15302f" stroke-width="3"/></svg>Mezza<small>사용 설명서</small></a>
+<div class="search" role="search">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#a9c6c1" stroke-width="1.6"><circle cx="7" cy="7" r="5"/><path d="M11 11l3.5 3.5"/></svg>
+<input id="q" type="search" placeholder="설명서 검색 (예: 메일, 엑셀)" aria-label="설명서 검색" autocomplete="off" aria-controls="results">
+<div id="results" hidden></div>
+<p id="search-status" class="sr" role="status"></p>
+</div>
+<a class="get" href="https://github.com/zias7039/Mezza-Releases/releases/latest/download/Mezza_Setup.exe"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#0e2423" stroke-width="1.8"><path d="M8 2v8M4.5 7L8 10.5 11.5 7M2.5 13.5h11"/></svg>설치 파일 받기</a>
+</div></header>
+<div class="wrap">
+<nav class="toc" aria-label="설명서 목차"><h2>시작하기</h2><ul><li><a href="install.html">설치와 인증키</a></li><li><a href="first-run.html">처음 실행하기</a></li></ul><h2>일정 담기</h2><ul><li><a href="dart.html">DART에서 일정 담기</a></li><li><a href="excel.html">엑셀 일괄 등록</a></li><li><a href="manager-bulk.html">내 운용사 일정 일괄 등록</a></li></ul><h2>처리와 알림</h2><ul><li><a href="handle.html">입금 확인 · 청구 접수</a></li><li><a href="mail.html">메일 자동 발송</a></li><li><a href="alerts.html">신규 · 정정 공시 알림</a></li></ul><h2>참고</h2><ul><li><a href="funds.html">운용사 · 펀드별 배정 검색</a></li><li><a href="manager-dashboard.html">운용사별 대시보드</a></li><li><a href="cb.html">CB 시세 · 조건</a></li><li><a href="backup.html">저장 · 백업 · 업데이트</a></li></ul></nav>
+<main id="content">
+<p class="crumb">처음</p>
+<h1>Mezza 사용 설명서</h1>
+<p class="lead">메자닌(CB·BW·EB)의 풋·콜·리픽싱·만기 일정을 DART 공시에서 골라 내 원장에 담고, 매일 아침 메일로 받는 Windows 앱입니다.</p>
+<p><a class="get" href="https://github.com/zias7039/Mezza-Releases/releases/latest/download/Mezza_Setup.exe" style="margin:0 0 28px">설치 파일 받기 (Mezza_Setup.exe)</a></p>
+<figure><img src="screens/ledger.png" alt="Mezza 일정 관리 화면. 가상 예시 종목의 조기 상환, 풋옵션 청구, 리픽싱, 만기 상환 일정이 남은 기간, 금액, 담당자와 함께 날짜순으로 나열되어 있다." loading="lazy"><figcaption>일정 관리 · 화면의 종목·펀드·담당자는 가상 예시입니다.</figcaption></figure>
+<h2>무엇을 하려고 하나요?</h2>
+<div class="cards"><a href="install.html"><b>설치와 인증키</b><span>Mezza_Setup.exe 하나로 설치합니다. Python은 설치하지 않아도 됩니다.</span></a><a href="first-run.html"><b>처음 실행하기</b><span>바탕 화면이나 시작 메뉴의 Mezza 를 실행하면 브라우저에 http://127.0.0.1:8764/ 가 열…</span></a><a href="dart.html"><b>DART에서 일정 담기</b><span>CB·BW·EB 발행 결정 공시에서 필요한 날짜만 골라 내 원장에 넣습니다. 원장에 넣은 일정만 메일 브리핑…</span></a><a href="excel.html"><b>엑셀 일괄 등록</b><span>가지고 있는 엑셀 파일의 일정을 한 번에 원장에 넣습니다. 미처리 일정 한 건을 한 행에 둡니다.</span></a><a href="manager-bulk.html"><b>내 운용사 일정 일괄 등록</b><span>내 운용사에 배정된 공시 일정을 미리 보고 한 번에 원장에 넣습니다. 이 작업은 메일을 보내지 않습니다.</span></a><a href="handle.html"><b>입금 확인 · 청구 접수</b><span>일정 관리 에서 행을 열어 일정을 고치거나 처리 결과를 기록합니다. 기록은 변경 이력에 남습니다.</span></a><a href="mail.html"><b>메일 자동 발송</b><span>매일 오전 8시 30분에 미처리 일정을 메일로 보냅니다. 처음에는 꺼져 있고, 설정을 저장하거나 화면을 열어…</span></a><a href="alerts.html"><b>신규 · 정정 공시 알림</b><span>내 운용사와 관련된 새 공시와 정정 공시를 매일 두 번 확인해 Windows 알림으로 알려 줍니다.</span></a><a href="funds.html"><b>운용사 · 펀드별 배정 검색</b><span>DART 공시 → 운용사 · 펀드별 배정 에서 어느 운용사와 펀드가 어떤 회차를 배정받았는지 찾습니다.</span></a><a href="manager-dashboard.html"><b>운용사별 대시보드</b><span>설정 → 내 운용사 를 저장하면 대시보드가 그 운용사 기준으로 바뀝니다. 내 원장이 비어 있어도 공개 배정 …</span></a><a href="cb.html"><b>CB 시세 · 조건</b><span>CB 종목의 현재가, 참고 패리티, 회차 잔액과 YTM·YTP·YTC를 봅니다. 한국투자증권 키가 필요합니다…</span></a><a href="backup.html"><b>저장 · 백업 · 업데이트</b><span>원장과 설정은 이 PC의 %LOCALAPPDATA%\MezzaDesk 에만 저장됩니다.</span></a></div>
+<aside class="note"><p>Windows와 <a href='https://opendart.fss.or.kr/'>OpenDART</a> 인증키가 필요합니다. 원장은 내 PC에만 저장됩니다.</p></aside>
+<nav class="pager" aria-label="다음 쪽"><a class="next" href="install.html"><small>다음</small><b>설치와 인증키 ›</b></a></nav>
+<footer><p>공시 자료의 출처는 <a href="https://opendart.fss.or.kr/">금융감독원 OpenDART</a>입니다. Mezza가 추출·가공한 자료이며 금융감독원의 심사·승인을 받은 서비스가 아닙니다. 원문은 접수번호로 <a href="https://dart.fss.or.kr/">DART</a>에서 확인하세요.</p><p><a href="https://github.com/zias7039/Mezza-Releases">GitHub 저장소</a> · <a href="https://github.com/zias7039/Mezza-Releases/releases">버전별 변경 사항</a></p></footer>
+</main>
+</div>
+<script src="search.js"></script>
+</body>
+</html>
