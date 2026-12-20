@@ -1,12 +1,32 @@
-# Mezza Desktop
+<h1 align="center">Mezza Desktop</h1>
 
-메자닌(CB·BW·EB)의 풋·콜·리픽싱·만기 일정을 DART 공시에서 읽어 와 내 원장으로 관리하는 Windows 앱입니다.
+<p align="center">메자닌(CB·BW·EB)의 풋·콜·리픽싱·만기 일정을 DART 공시에서 읽어 와 내 원장으로 관리하는 Windows 앱입니다.</p>
 
-**[설치 파일 받기 (Mezza_Setup.exe)](https://github.com/zias7039/Mezza-Releases/releases/latest/download/Mezza_Setup.exe)** · [버전별 변경 사항](https://github.com/zias7039/Mezza-Releases/releases)
+<p align="center">
+<a href="https://github.com/zias7039/Mezza-Releases/releases/latest/download/Mezza_Setup.exe"><b>설치 파일 받기 (Mezza_Setup.exe)</b></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/zias7039/Mezza-Releases/releases">버전별 변경 사항</a>
+</p>
 
-| 공시 조회 | 원장 관리 | 운용사별 대시보드 | 메일 브리핑 |
-|---|---|---|---|
-| 최근 5년 CB·BW·EB 발행결정에서 일정을 읽습니다 | 확인한 일정만 등록하고 청구·입금·제외를 기록합니다. 엑셀도 가져옵니다 | 운용사에 배정된 회차와 다가오는 일정을 모아 봅니다 | 매일 아침 처리할 일정을 메일로 보냅니다(처음엔 꺼짐) |
+<p align="center"><img src="docs/screens/ledger.png" width="880" alt="Mezza 일정 관리 화면. 가상 예시 종목의 조기 상환, 풋옵션 청구, 리픽싱, 만기 상환 일정이 남은 기간, 금액, 담당자와 함께 날짜순으로 나열되어 있다."></p>
+<p align="center"><sub>일정 관리 · 남은 기간과 일정 유형을 날짜순으로 봅니다. 화면의 종목·펀드·담당자는 가상 예시입니다.</sub></p>
+
+<table>
+<tr>
+<td width="33%" valign="top"><img src="docs/screens/dart-list.png" alt="DART 발행 공시 목록. 최근 30일 CB 발행결정마다 발행 총액, 납입일, 만기일과 풋·콜 일정 개수가 표시되어 있다."><br><b>공시 조회</b><br><sub>최근 5년 CB·BW·EB 발행결정을 모아 풋·콜 일정 개수까지 보여 줍니다.</sub></td>
+<td width="33%" valign="top"><img src="docs/screens/dart-detail.png" alt="성일하이텍 4CB 공시 상세. 원문에서 읽은 풋옵션 청구 16건, 계산값 표시가 붙은 리픽싱 8건, 콜 통지 표 분류 안내가 보인다."><br><b>공시 상세</b><br><sub>원문에서 읽은 날짜와 계산값을 나눠 보여 주고, 고른 일정만 원장에 등록합니다.</sub></td>
+<td width="33%" valign="top"><img src="docs/screens/calendar.png" alt="2026년 12월 캘린더. 가상 예시 일정이 유형별 색 점과 함께 날짜 칸에 표시되어 있다."><br><b>캘린더</b><br><sub>풋·콜·리픽싱·상환을 색으로 나눠 한 달 단위로 봅니다.</sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>어떻게 읽나요?</b><br>표에 적힌 날짜는 그대로 쓰고, 문장으로만 적힌 날짜는 계산값으로 따로 표시합니다.<br><a href="#일정-추출-방식">일정 추출 방식 보기</a></td>
+<td width="50%" valign="top"><b>무엇이 필요한가요?</b><br>Windows와 OpenDART 인증키가 필요합니다. 원장은 내 PC에만 저장됩니다.<br><a href="#설치와-업데이트">설치와 업데이트 보기</a></td>
+</tr>
+</table>
+
+운용사별 대시보드와 매일 아침 일정 메일(처음엔 꺼짐)도 쓸 수 있습니다.
 
 ## 일정은 이렇게 생깁니다
 
