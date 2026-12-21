@@ -5,6 +5,8 @@
 <p align="center">
 <a href="https://github.com/zias7039/Mezza-Releases/releases/latest/download/Mezza_Setup.exe"><b>설치 파일 받기 (Mezza_Setup.exe)</b></a>
 &nbsp;·&nbsp;
+<a href="https://zias7039.github.io/Mezza-Releases/"><b>사용 설명서</b></a>
+&nbsp;·&nbsp;
 <a href="https://github.com/zias7039/Mezza-Releases/releases">버전별 변경 사항</a>
 </p>
 
